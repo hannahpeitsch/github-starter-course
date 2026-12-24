@@ -1,6 +1,7 @@
 # :wave: The Basics of GitHub 
 
 # hannah was here!
+just seeing my edits in real time
 
 ## 🤓 Course overview and learning outcomes 
 
